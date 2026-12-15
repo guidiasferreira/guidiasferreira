@@ -4,7 +4,7 @@
 
 Olá! Me chamo **Guilherme Dias Ferreira**, tenho 20 anos e sou de Viradouro-SP.
 
-Atualmente, curso **Big Data no Agronegócio** na Faculdade de Tecnologia Jorge Caram Sabbag (Fatec Bebedouro).
+Atualmente, finalizei minha formação em Tecnologia em **Big Data no Agronegócio** na Faculdade de Tecnologia Jorge Caram Sabbag (Fatec Bebedouro).
 
 Tenho experiência em desenvolvimento de software, automação de processos, integração de sistemas e análise de dados. Também desenvolvo projetos envolvendo Inteligência Artificial, Machine Learning e aplicações desktop.
 
